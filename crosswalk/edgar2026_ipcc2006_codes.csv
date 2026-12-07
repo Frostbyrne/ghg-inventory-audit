@@ -1,0 +1,222 @@
+edgar_file,ipcc2006_code,name,substance,fossil_bio,n_country_rows
+EDGAR_AR5_GHG_1970_2025.xlsx,1.A.1.a,Main Activity Electricity and Heat Production,GWP_100_AR5_GHG,bio,164
+EDGAR_AR5_GHG_1970_2025.xlsx,1.A.1.a,Main Activity Electricity and Heat Production,GWP_100_AR5_GHG,fossil,208
+EDGAR_AR5_GHG_1970_2025.xlsx,1.A.1.bc,Petroleum Refining - Manufacture of Solid Fuels and Other Energy Industries,GWP_100_AR5_GHG,bio,29
+EDGAR_AR5_GHG_1970_2025.xlsx,1.A.1.bc,Petroleum Refining - Manufacture of Solid Fuels and Other Energy Industries,GWP_100_AR5_GHG,fossil,159
+EDGAR_AR5_GHG_1970_2025.xlsx,1.A.2,Manufacturing Industries and Construction,GWP_100_AR5_GHG,bio,175
+EDGAR_AR5_GHG_1970_2025.xlsx,1.A.2,Manufacturing Industries and Construction,GWP_100_AR5_GHG,fossil,207
+EDGAR_AR5_GHG_1970_2025.xlsx,1.A.3.a,Civil Aviation,GWP_100_AR5_GHG,bio,6
+EDGAR_AR5_GHG_1970_2025.xlsx,1.A.3.a,Civil Aviation,GWP_100_AR5_GHG,fossil,192
+EDGAR_AR5_GHG_1970_2025.xlsx,1.A.3.b,Road Transportation,GWP_100_AR5_GHG,bio,103
+EDGAR_AR5_GHG_1970_2025.xlsx,1.A.3.b,Road Transportation,GWP_100_AR5_GHG,fossil,208
+EDGAR_AR5_GHG_1970_2025.xlsx,1.A.3.c,Railways,GWP_100_AR5_GHG,bio,25
+EDGAR_AR5_GHG_1970_2025.xlsx,1.A.3.c,Railways,GWP_100_AR5_GHG,fossil,136
+EDGAR_AR5_GHG_1970_2025.xlsx,1.A.3.d,Water-borne Navigation,GWP_100_AR5_GHG,bio,20
+EDGAR_AR5_GHG_1970_2025.xlsx,1.A.3.d,Water-borne Navigation,GWP_100_AR5_GHG,fossil,163
+EDGAR_AR5_GHG_1970_2025.xlsx,1.A.3.e,Other Transportation,GWP_100_AR5_GHG,bio,9
+EDGAR_AR5_GHG_1970_2025.xlsx,1.A.3.e,Other Transportation,GWP_100_AR5_GHG,fossil,143
+EDGAR_AR5_GHG_1970_2025.xlsx,1.A.4,Residential and other sectors,GWP_100_AR5_GHG,bio,202
+EDGAR_AR5_GHG_1970_2025.xlsx,1.A.4,Residential and other sectors,GWP_100_AR5_GHG,fossil,208
+EDGAR_AR5_GHG_1970_2025.xlsx,1.A.5,Non-Specified,GWP_100_AR5_GHG,bio,118
+EDGAR_AR5_GHG_1970_2025.xlsx,1.A.5,Non-Specified,GWP_100_AR5_GHG,fossil,179
+EDGAR_AR5_GHG_1970_2025.xlsx,1.B.1,Solid Fuels,GWP_100_AR5_GHG,bio,146
+EDGAR_AR5_GHG_1970_2025.xlsx,1.B.1,Solid Fuels,GWP_100_AR5_GHG,fossil,95
+EDGAR_AR5_GHG_1970_2025.xlsx,1.B.2,Oil and Natural Gas,GWP_100_AR5_GHG,bio,69
+EDGAR_AR5_GHG_1970_2025.xlsx,1.B.2,Oil and Natural Gas,GWP_100_AR5_GHG,fossil,202
+EDGAR_AR5_GHG_1970_2025.xlsx,2.A.1,Cement production,GWP_100_AR5_GHG,fossil,164
+EDGAR_AR5_GHG_1970_2025.xlsx,2.A.2,Lime production,GWP_100_AR5_GHG,fossil,114
+EDGAR_AR5_GHG_1970_2025.xlsx,2.A.3,Glass Production,GWP_100_AR5_GHG,fossil,208
+EDGAR_AR5_GHG_1970_2025.xlsx,2.A.4,Other Process Uses of Carbonates,GWP_100_AR5_GHG,fossil,185
+EDGAR_AR5_GHG_1970_2025.xlsx,2.B,Chemical Industry,GWP_100_AR5_GHG,fossil,102
+EDGAR_AR5_GHG_1970_2025.xlsx,2.C,Metal Industry,GWP_100_AR5_GHG,fossil,129
+EDGAR_AR5_GHG_1970_2025.xlsx,2.D,Non-Energy Products from Fuels and Solvent Use,GWP_100_AR5_GHG,fossil,222
+EDGAR_AR5_GHG_1970_2025.xlsx,2.E,Electronics Industry,GWP_100_AR5_GHG,fossil,27
+EDGAR_AR5_GHG_1970_2025.xlsx,2.F,Product Uses as Substitutes for Ozone Depleting Substances,GWP_100_AR5_GHG,fossil,144
+EDGAR_AR5_GHG_1970_2025.xlsx,2.G,Other Product Manufacture and Use,GWP_100_AR5_GHG,fossil,221
+EDGAR_AR5_GHG_1970_2025.xlsx,3.A.1,Enteric Fermentation,GWP_100_AR5_GHG,fossil,212
+EDGAR_AR5_GHG_1970_2025.xlsx,3.A.2,Manure Management,GWP_100_AR5_GHG,fossil,213
+EDGAR_AR5_GHG_1970_2025.xlsx,3.C.1,Emissions from biomass burning,GWP_100_AR5_GHG,bio,203
+EDGAR_AR5_GHG_1970_2025.xlsx,3.C.2,Liming,GWP_100_AR5_GHG,fossil,111
+EDGAR_AR5_GHG_1970_2025.xlsx,3.C.3,Urea application,GWP_100_AR5_GHG,fossil,110
+EDGAR_AR5_GHG_1970_2025.xlsx,3.C.4,Direct N2O Emissions from managed soils,GWP_100_AR5_GHG,fossil,214
+EDGAR_AR5_GHG_1970_2025.xlsx,3.C.5,Indirect N2O Emissions from managed soils,GWP_100_AR5_GHG,fossil,214
+EDGAR_AR5_GHG_1970_2025.xlsx,3.C.6,Indirect N2O Emissions from manure management,GWP_100_AR5_GHG,fossil,213
+EDGAR_AR5_GHG_1970_2025.xlsx,3.C.7,Rice cultivations,GWP_100_AR5_GHG,fossil,141
+EDGAR_AR5_GHG_1970_2025.xlsx,4.A,Solid Waste Disposal,GWP_100_AR5_GHG,fossil,209
+EDGAR_AR5_GHG_1970_2025.xlsx,4.B,Biological Treatment of Solid Waste,GWP_100_AR5_GHG,fossil,103
+EDGAR_AR5_GHG_1970_2025.xlsx,4.C,Incineration and Open Burning of Waste,GWP_100_AR5_GHG,bio,69
+EDGAR_AR5_GHG_1970_2025.xlsx,4.C,Incineration and Open Burning of Waste,GWP_100_AR5_GHG,fossil,116
+EDGAR_AR5_GHG_1970_2025.xlsx,4.D,Wastewater Treatment and Discharge,GWP_100_AR5_GHG,fossil,221
+EDGAR_AR5_GHG_1970_2025.xlsx,4.E,Other,GWP_100_AR5_GHG,fossil,208
+EDGAR_AR5_GHG_1970_2025.xlsx,5.A,Indirect N2O emissions from the atmospheric deposition of nitrogen in NOx and NH3,GWP_100_AR5_GHG,fossil,216
+EDGAR_AR5_GHG_1970_2025.xlsx,5.B,Fossil fuel fires,GWP_100_AR5_GHG,fossil,5
+EDGAR_CH4_1970_2025.xlsx,1.A.1.a,Main Activity Electricity and Heat Production,CH4,bio,164
+EDGAR_CH4_1970_2025.xlsx,1.A.1.a,Main Activity Electricity and Heat Production,CH4,fossil,208
+EDGAR_CH4_1970_2025.xlsx,1.A.1.bc,Petroleum Refining - Manufacture of Solid Fuels and Other Energy Industries,CH4,bio,29
+EDGAR_CH4_1970_2025.xlsx,1.A.1.bc,Petroleum Refining - Manufacture of Solid Fuels and Other Energy Industries,CH4,fossil,159
+EDGAR_CH4_1970_2025.xlsx,1.A.2,Manufacturing Industries and Construction,CH4,bio,175
+EDGAR_CH4_1970_2025.xlsx,1.A.2,Manufacturing Industries and Construction,CH4,fossil,207
+EDGAR_CH4_1970_2025.xlsx,1.A.3.a,Civil Aviation,CH4,bio,6
+EDGAR_CH4_1970_2025.xlsx,1.A.3.a,Civil Aviation,CH4,fossil,192
+EDGAR_CH4_1970_2025.xlsx,1.A.3.b,Road Transportation,CH4,bio,103
+EDGAR_CH4_1970_2025.xlsx,1.A.3.b,Road Transportation,CH4,fossil,208
+EDGAR_CH4_1970_2025.xlsx,1.A.3.c,Railways,CH4,bio,25
+EDGAR_CH4_1970_2025.xlsx,1.A.3.c,Railways,CH4,fossil,136
+EDGAR_CH4_1970_2025.xlsx,1.A.3.d,Water-borne Navigation,CH4,bio,20
+EDGAR_CH4_1970_2025.xlsx,1.A.3.d,Water-borne Navigation,CH4,fossil,163
+EDGAR_CH4_1970_2025.xlsx,1.A.3.e,Other Transportation,CH4,bio,9
+EDGAR_CH4_1970_2025.xlsx,1.A.3.e,Other Transportation,CH4,fossil,143
+EDGAR_CH4_1970_2025.xlsx,1.A.4,Residential and other sectors,CH4,bio,202
+EDGAR_CH4_1970_2025.xlsx,1.A.4,Residential and other sectors,CH4,fossil,208
+EDGAR_CH4_1970_2025.xlsx,1.A.5,Non-Specified,CH4,bio,118
+EDGAR_CH4_1970_2025.xlsx,1.A.5,Non-Specified,CH4,fossil,179
+EDGAR_CH4_1970_2025.xlsx,1.B.1,Solid Fuels,CH4,bio,146
+EDGAR_CH4_1970_2025.xlsx,1.B.1,Solid Fuels,CH4,fossil,86
+EDGAR_CH4_1970_2025.xlsx,1.B.2,Oil and Natural Gas,CH4,bio,69
+EDGAR_CH4_1970_2025.xlsx,1.B.2,Oil and Natural Gas,CH4,fossil,196
+EDGAR_CH4_1970_2025.xlsx,2.B,Chemical Industry,CH4,fossil,76
+EDGAR_CH4_1970_2025.xlsx,2.C,Metal Industry,CH4,fossil,82
+EDGAR_CH4_1970_2025.xlsx,3.A.1,Enteric Fermentation,CH4,fossil,212
+EDGAR_CH4_1970_2025.xlsx,3.A.2,Manure Management,CH4,fossil,213
+EDGAR_CH4_1970_2025.xlsx,3.C.1,Emissions from biomass burning,CH4,bio,203
+EDGAR_CH4_1970_2025.xlsx,3.C.7,Rice cultivations,CH4,fossil,141
+EDGAR_CH4_1970_2025.xlsx,4.A,Solid Waste Disposal,CH4,fossil,209
+EDGAR_CH4_1970_2025.xlsx,4.B,Biological Treatment of Solid Waste,CH4,fossil,103
+EDGAR_CH4_1970_2025.xlsx,4.C,Incineration and Open Burning of Waste,CH4,bio,69
+EDGAR_CH4_1970_2025.xlsx,4.C,Incineration and Open Burning of Waste,CH4,fossil,116
+EDGAR_CH4_1970_2025.xlsx,4.D,Wastewater Treatment and Discharge,CH4,fossil,221
+EDGAR_CH4_1970_2025.xlsx,4.E,Other,CH4,fossil,208
+EDGAR_CH4_1970_2025.xlsx,5.B,Fossil fuel fires,CH4,fossil,5
+EDGAR_F-gases_1990_2025.xlsx,2.B,Chemical Industry,C2F6,fossil,6
+EDGAR_F-gases_1990_2025.xlsx,2.B,Chemical Industry,C3F8,fossil,4
+EDGAR_F-gases_1990_2025.xlsx,2.B,Chemical Industry,C4F10,fossil,2
+EDGAR_F-gases_1990_2025.xlsx,2.B,Chemical Industry,C5F12,fossil,2
+EDGAR_F-gases_1990_2025.xlsx,2.B,Chemical Industry,C6F14,fossil,2
+EDGAR_F-gases_1990_2025.xlsx,2.B,Chemical Industry,CF4,fossil,7
+EDGAR_F-gases_1990_2025.xlsx,2.B,Chemical Industry,HFC-125,fossil,9
+EDGAR_F-gases_1990_2025.xlsx,2.B,Chemical Industry,HFC-134,fossil,2
+EDGAR_F-gases_1990_2025.xlsx,2.B,Chemical Industry,HFC-134a,fossil,8
+EDGAR_F-gases_1990_2025.xlsx,2.B,Chemical Industry,HFC-143a,fossil,7
+EDGAR_F-gases_1990_2025.xlsx,2.B,Chemical Industry,HFC-152a,fossil,5
+EDGAR_F-gases_1990_2025.xlsx,2.B,Chemical Industry,HFC-227ea,fossil,5
+EDGAR_F-gases_1990_2025.xlsx,2.B,Chemical Industry,HFC-23,fossil,21
+EDGAR_F-gases_1990_2025.xlsx,2.B,Chemical Industry,HFC-236fa,fossil,3
+EDGAR_F-gases_1990_2025.xlsx,2.B,Chemical Industry,HFC-245fa,fossil,2
+EDGAR_F-gases_1990_2025.xlsx,2.B,Chemical Industry,HFC-32,fossil,8
+EDGAR_F-gases_1990_2025.xlsx,2.B,Chemical Industry,HFC-365mfc,fossil,2
+EDGAR_F-gases_1990_2025.xlsx,2.B,Chemical Industry,HFC-41,fossil,1
+EDGAR_F-gases_1990_2025.xlsx,2.B,Chemical Industry,HFC-43-10-mee,fossil,1
+EDGAR_F-gases_1990_2025.xlsx,2.B,Chemical Industry,NF3,fossil,4
+EDGAR_F-gases_1990_2025.xlsx,2.B,Chemical Industry,SF6,fossil,8
+EDGAR_F-gases_1990_2025.xlsx,2.B,Chemical Industry,c-C4F8,fossil,3
+EDGAR_F-gases_1990_2025.xlsx,2.C,Metal Industry,C2F6,fossil,51
+EDGAR_F-gases_1990_2025.xlsx,2.C,Metal Industry,C3F8,fossil,1
+EDGAR_F-gases_1990_2025.xlsx,2.C,Metal Industry,CF4,fossil,51
+EDGAR_F-gases_1990_2025.xlsx,2.C,Metal Industry,HFC-125,fossil,1
+EDGAR_F-gases_1990_2025.xlsx,2.C,Metal Industry,HFC-134a,fossil,6
+EDGAR_F-gases_1990_2025.xlsx,2.C,Metal Industry,SF6,fossil,22
+EDGAR_F-gases_1990_2025.xlsx,2.E,Electronics Industry,C2F6,fossil,18
+EDGAR_F-gases_1990_2025.xlsx,2.E,Electronics Industry,C3F8,fossil,11
+EDGAR_F-gases_1990_2025.xlsx,2.E,Electronics Industry,C6F14,fossil,2
+EDGAR_F-gases_1990_2025.xlsx,2.E,Electronics Industry,CF4,fossil,21
+EDGAR_F-gases_1990_2025.xlsx,2.E,Electronics Industry,HFC-125,fossil,3
+EDGAR_F-gases_1990_2025.xlsx,2.E,Electronics Industry,HFC-134a,fossil,2
+EDGAR_F-gases_1990_2025.xlsx,2.E,Electronics Industry,HFC-23,fossil,22
+EDGAR_F-gases_1990_2025.xlsx,2.E,Electronics Industry,HFC-236fa,fossil,1
+EDGAR_F-gases_1990_2025.xlsx,2.E,Electronics Industry,HFC-32,fossil,10
+EDGAR_F-gases_1990_2025.xlsx,2.E,Electronics Industry,HFC-41,fossil,7
+EDGAR_F-gases_1990_2025.xlsx,2.E,Electronics Industry,NF3,fossil,20
+EDGAR_F-gases_1990_2025.xlsx,2.E,Electronics Industry,SF6,fossil,23
+EDGAR_F-gases_1990_2025.xlsx,2.E,Electronics Industry,c-C4F8,fossil,15
+EDGAR_F-gases_1990_2025.xlsx,2.F,Product Uses as Substitutes for Ozone Depleting Substances,C2F6,fossil,19
+EDGAR_F-gases_1990_2025.xlsx,2.F,Product Uses as Substitutes for Ozone Depleting Substances,C3F8,fossil,20
+EDGAR_F-gases_1990_2025.xlsx,2.F,Product Uses as Substitutes for Ozone Depleting Substances,C4F10,fossil,3
+EDGAR_F-gases_1990_2025.xlsx,2.F,Product Uses as Substitutes for Ozone Depleting Substances,C5F12,fossil,1
+EDGAR_F-gases_1990_2025.xlsx,2.F,Product Uses as Substitutes for Ozone Depleting Substances,C6F14,fossil,3
+EDGAR_F-gases_1990_2025.xlsx,2.F,Product Uses as Substitutes for Ozone Depleting Substances,CF4,fossil,8
+EDGAR_F-gases_1990_2025.xlsx,2.F,Product Uses as Substitutes for Ozone Depleting Substances,HFC-125,fossil,132
+EDGAR_F-gases_1990_2025.xlsx,2.F,Product Uses as Substitutes for Ozone Depleting Substances,HFC-134,fossil,5
+EDGAR_F-gases_1990_2025.xlsx,2.F,Product Uses as Substitutes for Ozone Depleting Substances,HFC-134a,fossil,143
+EDGAR_F-gases_1990_2025.xlsx,2.F,Product Uses as Substitutes for Ozone Depleting Substances,HFC-143,fossil,2
+EDGAR_F-gases_1990_2025.xlsx,2.F,Product Uses as Substitutes for Ozone Depleting Substances,HFC-143a,fossil,129
+EDGAR_F-gases_1990_2025.xlsx,2.F,Product Uses as Substitutes for Ozone Depleting Substances,HFC-152a,fossil,115
+EDGAR_F-gases_1990_2025.xlsx,2.F,Product Uses as Substitutes for Ozone Depleting Substances,HFC-227ea,fossil,121
+EDGAR_F-gases_1990_2025.xlsx,2.F,Product Uses as Substitutes for Ozone Depleting Substances,HFC-23,fossil,42
+EDGAR_F-gases_1990_2025.xlsx,2.F,Product Uses as Substitutes for Ozone Depleting Substances,HFC-236fa,fossil,21
+EDGAR_F-gases_1990_2025.xlsx,2.F,Product Uses as Substitutes for Ozone Depleting Substances,HFC-245fa,fossil,98
+EDGAR_F-gases_1990_2025.xlsx,2.F,Product Uses as Substitutes for Ozone Depleting Substances,HFC-32,fossil,131
+EDGAR_F-gases_1990_2025.xlsx,2.F,Product Uses as Substitutes for Ozone Depleting Substances,HFC-365mfc,fossil,102
+EDGAR_F-gases_1990_2025.xlsx,2.F,Product Uses as Substitutes for Ozone Depleting Substances,HFC-41,fossil,3
+EDGAR_F-gases_1990_2025.xlsx,2.F,Product Uses as Substitutes for Ozone Depleting Substances,HFC-43-10-mee,fossil,14
+EDGAR_F-gases_1990_2025.xlsx,2.F,Product Uses as Substitutes for Ozone Depleting Substances,c-C4F8,fossil,3
+EDGAR_F-gases_1990_2025.xlsx,2.G,Other Product Manufacture and Use,C2F6,fossil,8
+EDGAR_F-gases_1990_2025.xlsx,2.G,Other Product Manufacture and Use,C3F8,fossil,13
+EDGAR_F-gases_1990_2025.xlsx,2.G,Other Product Manufacture and Use,C4F10,fossil,5
+EDGAR_F-gases_1990_2025.xlsx,2.G,Other Product Manufacture and Use,C5F12,fossil,3
+EDGAR_F-gases_1990_2025.xlsx,2.G,Other Product Manufacture and Use,C6F14,fossil,5
+EDGAR_F-gases_1990_2025.xlsx,2.G,Other Product Manufacture and Use,CF4,fossil,6
+EDGAR_F-gases_1990_2025.xlsx,2.G,Other Product Manufacture and Use,HFC-134a,fossil,2
+EDGAR_F-gases_1990_2025.xlsx,2.G,Other Product Manufacture and Use,HFC-23,fossil,1
+EDGAR_F-gases_1990_2025.xlsx,2.G,Other Product Manufacture and Use,HFC-245fa,fossil,1
+EDGAR_F-gases_1990_2025.xlsx,2.G,Other Product Manufacture and Use,HFC-365mfc,fossil,2
+EDGAR_F-gases_1990_2025.xlsx,2.G,Other Product Manufacture and Use,HFC-43-10-mee,fossil,1
+EDGAR_F-gases_1990_2025.xlsx,2.G,Other Product Manufacture and Use,SF6,fossil,76
+EDGAR_F-gases_1990_2025.xlsx,2.G,Other Product Manufacture and Use,c-C4F8,fossil,2
+EDGAR_N2O_1970_2025.xlsx,1.A.1.a,Main Activity Electricity and Heat Production,N2O,bio,164
+EDGAR_N2O_1970_2025.xlsx,1.A.1.a,Main Activity Electricity and Heat Production,N2O,fossil,208
+EDGAR_N2O_1970_2025.xlsx,1.A.1.bc,Petroleum Refining - Manufacture of Solid Fuels and Other Energy Industries,N2O,bio,29
+EDGAR_N2O_1970_2025.xlsx,1.A.1.bc,Petroleum Refining - Manufacture of Solid Fuels and Other Energy Industries,N2O,fossil,159
+EDGAR_N2O_1970_2025.xlsx,1.A.2,Manufacturing Industries and Construction,N2O,bio,175
+EDGAR_N2O_1970_2025.xlsx,1.A.2,Manufacturing Industries and Construction,N2O,fossil,207
+EDGAR_N2O_1970_2025.xlsx,1.A.3.a,Civil Aviation,N2O,bio,6
+EDGAR_N2O_1970_2025.xlsx,1.A.3.a,Civil Aviation,N2O,fossil,192
+EDGAR_N2O_1970_2025.xlsx,1.A.3.b,Road Transportation,N2O,bio,103
+EDGAR_N2O_1970_2025.xlsx,1.A.3.b,Road Transportation,N2O,fossil,208
+EDGAR_N2O_1970_2025.xlsx,1.A.3.c,Railways,N2O,bio,25
+EDGAR_N2O_1970_2025.xlsx,1.A.3.c,Railways,N2O,fossil,136
+EDGAR_N2O_1970_2025.xlsx,1.A.3.d,Water-borne Navigation,N2O,bio,20
+EDGAR_N2O_1970_2025.xlsx,1.A.3.d,Water-borne Navigation,N2O,fossil,163
+EDGAR_N2O_1970_2025.xlsx,1.A.3.e,Other Transportation,N2O,bio,9
+EDGAR_N2O_1970_2025.xlsx,1.A.3.e,Other Transportation,N2O,fossil,143
+EDGAR_N2O_1970_2025.xlsx,1.A.4,Residential and other sectors,N2O,bio,202
+EDGAR_N2O_1970_2025.xlsx,1.A.4,Residential and other sectors,N2O,fossil,208
+EDGAR_N2O_1970_2025.xlsx,1.A.5,Non-Specified,N2O,bio,118
+EDGAR_N2O_1970_2025.xlsx,1.A.5,Non-Specified,N2O,fossil,179
+EDGAR_N2O_1970_2025.xlsx,1.B.1,Solid Fuels,N2O,bio,146
+EDGAR_N2O_1970_2025.xlsx,1.B.2,Oil and Natural Gas,N2O,fossil,125
+EDGAR_N2O_1970_2025.xlsx,2.B,Chemical Industry,N2O,fossil,65
+EDGAR_N2O_1970_2025.xlsx,2.G,Other Product Manufacture and Use,N2O,fossil,221
+EDGAR_N2O_1970_2025.xlsx,3.A.2,Manure Management,N2O,fossil,212
+EDGAR_N2O_1970_2025.xlsx,3.C.1,Emissions from biomass burning,N2O,bio,203
+EDGAR_N2O_1970_2025.xlsx,3.C.4,Direct N2O Emissions from managed soils,N2O,fossil,214
+EDGAR_N2O_1970_2025.xlsx,3.C.5,Indirect N2O Emissions from managed soils,N2O,fossil,214
+EDGAR_N2O_1970_2025.xlsx,3.C.6,Indirect N2O Emissions from manure management,N2O,fossil,213
+EDGAR_N2O_1970_2025.xlsx,4.B,Biological Treatment of Solid Waste,N2O,fossil,103
+EDGAR_N2O_1970_2025.xlsx,4.C,Incineration and Open Burning of Waste,N2O,bio,69
+EDGAR_N2O_1970_2025.xlsx,4.C,Incineration and Open Burning of Waste,N2O,fossil,116
+EDGAR_N2O_1970_2025.xlsx,4.D,Wastewater Treatment and Discharge,N2O,fossil,221
+EDGAR_N2O_1970_2025.xlsx,5.A,Indirect N2O emissions from the atmospheric deposition of nitrogen in NOx and NH3,N2O,fossil,216
+EDGAR_N2O_1970_2025.xlsx,5.B,Fossil fuel fires,N2O,fossil,5
+IEA_EDGAR_CO2_1970_2025.xlsx,1.A.1.a,Main Activity Electricity and Heat Production,CO2,fossil,208
+IEA_EDGAR_CO2_1970_2025.xlsx,1.A.1.bc,Petroleum Refining - Manufacture of Solid Fuels and Other Energy Industries,CO2,fossil,159
+IEA_EDGAR_CO2_1970_2025.xlsx,1.A.2,Manufacturing Industries and Construction,CO2,fossil,207
+IEA_EDGAR_CO2_1970_2025.xlsx,1.A.3.a,Civil Aviation,CO2,fossil,192
+IEA_EDGAR_CO2_1970_2025.xlsx,1.A.3.b,Road Transportation,CO2,fossil,208
+IEA_EDGAR_CO2_1970_2025.xlsx,1.A.3.c,Railways,CO2,fossil,136
+IEA_EDGAR_CO2_1970_2025.xlsx,1.A.3.d,Water-borne Navigation,CO2,fossil,163
+IEA_EDGAR_CO2_1970_2025.xlsx,1.A.3.e,Other Transportation,CO2,fossil,143
+IEA_EDGAR_CO2_1970_2025.xlsx,1.A.4,Residential and other sectors,CO2,fossil,208
+IEA_EDGAR_CO2_1970_2025.xlsx,1.A.5,Non-Specified,CO2,fossil,179
+IEA_EDGAR_CO2_1970_2025.xlsx,1.B.1,Solid Fuels,CO2,fossil,95
+IEA_EDGAR_CO2_1970_2025.xlsx,1.B.2,Oil and Natural Gas,CO2,fossil,201
+IEA_EDGAR_CO2_1970_2025.xlsx,2.A.1,Cement production,CO2,fossil,164
+IEA_EDGAR_CO2_1970_2025.xlsx,2.A.2,Lime production,CO2,fossil,114
+IEA_EDGAR_CO2_1970_2025.xlsx,2.A.3,Glass Production,CO2,fossil,208
+IEA_EDGAR_CO2_1970_2025.xlsx,2.A.4,Other Process Uses of Carbonates,CO2,fossil,185
+IEA_EDGAR_CO2_1970_2025.xlsx,2.B,Chemical Industry,CO2,fossil,100
+IEA_EDGAR_CO2_1970_2025.xlsx,2.C,Metal Industry,CO2,fossil,129
+IEA_EDGAR_CO2_1970_2025.xlsx,2.D,Non-Energy Products from Fuels and Solvent Use,CO2,fossil,222
+IEA_EDGAR_CO2_1970_2025.xlsx,3.C.2,Liming,CO2,fossil,111
+IEA_EDGAR_CO2_1970_2025.xlsx,3.C.3,Urea application,CO2,fossil,110
+IEA_EDGAR_CO2_1970_2025.xlsx,4.C,Incineration and Open Burning of Waste,CO2,fossil,116
+IEA_EDGAR_CO2_1970_2025.xlsx,5.B,Fossil fuel fires,CO2,fossil,5

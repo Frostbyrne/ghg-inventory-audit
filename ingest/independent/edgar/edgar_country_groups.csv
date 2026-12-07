@@ -1,0 +1,12 @@
+edgar_code,edgar_name_2026_booklet,member_iso3,iso3_in_output,treatment,evidence
+CHE,Switzerland and Liechtenstein,CHE;LIE,CHE,merged: compare with CHE+LIE inventories summed (LIE is a separate UNFCCC Party; ~0.2 Mt CO2e),EDGAR_2026_GHG_booklet_2026.xlsx sheet GHG_totals_by_country
+ESP,Spain and Andorra,ESP;AND,ESP,merged: compare with ESP+AND (AND reports separately via BTR; ~0.5 Mt CO2e),same
+FRA,France and Monaco,FRA;MCO,FRA,merged: compare with FRA+MCO (MCO is a separate Annex I Party; ~0.1 Mt CO2e),same
+ITA,"Italy, San Marino and the Holy See",ITA;SMR;VAT,ITA,merged: compare with ITA+SMR (VAT reports nothing; SMR ~0.2 Mt CO2e),same
+ISR,"Israel and Palestine, State of",ISR;PSE,ISR,merged: compare with ISR+PSE (PSE is a UNFCCC Party; a few Mt CO2e so not negligible),same
+SDN,Sudan and South Sudan,SDN;SSD,SDN,merged for all years incl. post-2011: compare with SDN+SSD,same
+SCG,Serbia and Montenegro,SRB;MNE;XKX,SCG,merged (non-ISO code kept): compare with SRB+MNE; Kosovo assumed inside (not verified),same
+ANT,Curaçao (data files: Netherlands Antilles),CUW;SXM;BES,ANT,legacy Netherlands Antilles code (non-ISO code kept); no UNFCCC Party counterpart (covered by NLD Kingdom only if NLD reports it),"booklet names ANT 'Curaçao', data files 'Netherlands Antilles'"
+AIR,International Aviation,,XIA,non-country bunker row renamed to XIA (GCB convention); exclude from national comparisons,data files
+SEA,International Shipping,,XIS,non-country bunker row renamed to XIS (GCB convention); exclude from national comparisons,data files
+CHN,China,CHN,CHN,mainland only: HKG and MAC are separate EDGAR rows; China's BTR reports mainland separately from HK/Macao SAR,data files list HKG and MAC separately

@@ -1,0 +1,100 @@
+{
+ "deng/Inversions_CH4_v2022.csv": {
+  "bytes": 3024450,
+  "pinned_utc": "2026-12-07T10:20:58Z",
+  "sha256": "cc2f8c76f312f68816ef235f6142a90d47d116c7a14cfda6a1d240129ec28487",
+  "upstream_date": "",
+  "url": "https://zenodo.org/api/records/13887128/files/Inversions_CH4_v2022.csv/content"
+ },
+ "deng/Inversions_CO2_v2022.csv": {
+  "bytes": 669221,
+  "pinned_utc": "2026-12-07T10:20:58Z",
+  "sha256": "d33a12796de8974e034391ff89f0e680c9ed3c66af60856c363b039bad46f154",
+  "upstream_date": "",
+  "url": "https://zenodo.org/api/records/13887128/files/Inversions_CO2_v2022.csv/content"
+ },
+ "deng/Inversions_N2O_v2022.csv": {
+  "bytes": 136557,
+  "pinned_utc": "2026-12-07T10:20:58Z",
+  "sha256": "75cc48d31549d3fcd384a68fd375e0852004e615f364ef331cc8dabc9a412840",
+  "upstream_date": "",
+  "url": "https://zenodo.org/api/records/13887128/files/Inversions_N2O_v2022.csv/content"
+ },
+ "deng/README.md": {
+  "bytes": 1934,
+  "pinned_utc": "2026-12-07T10:20:58Z",
+  "sha256": "7c7ea6dcbde076076b966a1ad1a495366168b329639002259fa250f736d8be2b",
+  "upstream_date": "",
+  "url": "https://zenodo.org/api/records/13887128/files/README.md/content"
+ },
+ "edgar/EDGAR_AR5_GHG_1970_2025.zip": {
+  "bytes": 9595704,
+  "pinned_utc": "2026-12-07T10:13:29Z",
+  "sha256": "4346bbc87a48339cb612438d703be9204162269ccfa244b82c93b200d1c258c8",
+  "upstream_date": "",
+  "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/EDGAR/datasets/EDGAR_2026_GHG/EDGAR_AR5_GHG_1970_2025.zip"
+ },
+ "edgar/EDGAR_AR5g_F-gases_1990_2025.zip": {
+  "bytes": 471126,
+  "pinned_utc": "2026-12-07T10:13:29Z",
+  "sha256": "8483aca94139a9a599eacb06b800df71123e04438449eb0d7ff6d6b302d7b579",
+  "upstream_date": "",
+  "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/EDGAR/datasets/EDGAR_2026_GHG/EDGAR_AR5g_F-gases_1990_2025.zip"
+ },
+ "edgar/EDGAR_CH4_1970_2025.zip": {
+  "bytes": 5719692,
+  "pinned_utc": "2026-12-07T10:13:29Z",
+  "sha256": "07af3a93731d5c18a277bd5132bbaf71c572bb80c6bd55d2d2211a043eebb915",
+  "upstream_date": "",
+  "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/EDGAR/datasets/EDGAR_2026_GHG/EDGAR_CH4_1970_2025.zip"
+ },
+ "edgar/EDGAR_F-gases_1990_2025.zip": {
+  "bytes": 1467444,
+  "pinned_utc": "2026-12-07T10:13:29Z",
+  "sha256": "6064d9e1c7f8f6b194be140bd4b9a0cc012644a562b55b7d45d0c31ad1a037c9",
+  "upstream_date": "",
+  "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/EDGAR/datasets/EDGAR_2026_GHG/EDGAR_F-gases_1990_2025.zip"
+ },
+ "edgar/EDGAR_N2O_1970_2025.zip": {
+  "bytes": 6241014,
+  "pinned_utc": "2026-12-07T10:13:29Z",
+  "sha256": "b48da9befc595f94d946d30a66d14e0780766c7b103b93daa6da73b93a1b0afb",
+  "upstream_date": "",
+  "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/EDGAR/datasets/EDGAR_2026_GHG/EDGAR_N2O_1970_2025.zip"
+ },
+ "edgar/IEA_EDGAR_CO2_1970_2025.zip": {
+  "bytes": 4657858,
+  "pinned_utc": "2026-12-07T10:13:29Z",
+  "sha256": "c6dc817ddbc7c25ffa1c48ac9a4bd257c8059531420b453c866e3d5d35434afe",
+  "upstream_date": "",
+  "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/EDGAR/datasets/EDGAR_2026_GHG/IEA_EDGAR_CO2_1970_2025.zip"
+ },
+ "edgar/booklet": {
+  "bytes": 4767596,
+  "pinned_utc": "2026-12-07T10:13:29Z",
+  "sha256": "bb77a0da5735925b3a6a64be63dade9e71b57174d5ec6c7eff872274df00f88c",
+  "upstream_date": "",
+  "url": "https://edgar.jrc.ec.europa.eu/booklet/EDGAR_2026_GHG_booklet_2026.xlsx"
+ },
+ "edgar/copyright.txt": {
+  "bytes": 540,
+  "pinned_utc": "2026-12-07T10:13:29Z",
+  "sha256": "f20723519a580fb35b3499870f0b1baea54f483195105416e547f0014f1610d2",
+  "upstream_date": "",
+  "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/EDGAR/datasets/EDGAR_2026_GHG/copyright.txt"
+ },
+ "gcb/GCB2026v11_MtCO2_flat.csv": {
+  "bytes": 3238479,
+  "pinned_utc": "2026-12-07T10:20:08Z",
+  "sha256": "51981027f2de992ed824c21f40a93784dc618db9348755d0c6e67441c921d30a",
+  "upstream_date": "",
+  "url": "https://zenodo.org/api/records/23667912/files/GCB2026v11_MtCO2_flat.csv/content"
+ },
+ "gcb/GCB2026v11_MtCO2_flat_metadata.json": {
+  "bytes": 3784,
+  "pinned_utc": "2026-12-07T10:20:08Z",
+  "sha256": "52551e94ee91b42048929affe56d4abf204ccfd091fac1e33cafbd7d8a2b78ca",
+  "upstream_date": "",
+  "url": "https://zenodo.org/api/records/23667912/files/GCB2026v11_MtCO2_flat_metadata.json/content"
+ }
+}

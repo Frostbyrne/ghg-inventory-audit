@@ -1,0 +1,57 @@
+name: audit
+on:
+  schedule:
+    - cron: "23 5 3 * *"   # monthly (Climate TRACE releases monthly; CRT resubmissions and EDGAR/GCB annual)
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: ghg-audit
+  cancel-in-progress: true
+jobs:
+  ingest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with: { python-version: "3.x" }
+      - name: Environment
+        run: |
+          python -m venv /tmp/ghg-data/venv
+          /tmp/ghg-data/venv/bin/pip install -q pandas openpyxl pyarrow requests
+      - name: CRT submissions (PRIMAP mirror of UNFCCC CRT)
+        run: /tmp/ghg-data/venv/bin/python ingest/crt/fetch.py --data-dir /tmp/ghg-data/crt || /tmp/ghg-data/venv/bin/python ingest/crt/fetch.py
+      - name: Independent datasets (latest releases, re-pinned and recorded)
+        run: ingest/independent/run_all.sh --repin
+      - name: GCB per-country source file (independence labels)
+        run: |
+          mkdir -p /tmp/ghg-data/indep/raw/gcb
+          curl -sfL -o /tmp/ghg-data/indep/raw/gcb/GCB2026v11_sources_flat.csv "https://zenodo.org/api/records/23667912/files/GCB2026v11_sources_flat.csv/content"
+      - name: Pack
+        run: tar -czf /tmp/ghgdata.tgz -C /tmp ghg-data/crt/crt_long.csv ghg-data/indep/out ghg-data/indep/raw/gcb
+      - uses: actions/upload-artifact@v7
+        with: { name: ghgdata, path: /tmp/ghgdata.tgz, retention-days: 7 }
+  compare:
+    needs: ingest
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    environment: { name: github-pages, url: "${{ steps.deploy.outputs.page_url }}" }
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with: { python-version: "3.x" }
+      - uses: actions/download-artifact@v7
+        with: { name: ghgdata, path: /tmp }
+      - name: Compare and build site (derived statistics only)
+        run: |
+          tar -xzf /tmp/ghgdata.tgz -C /tmp
+          pip install -q pandas
+          python compare.py /tmp/ghg-data /tmp/ghg-data/out
+          RUN_DATE=$(date -u +%Y-%m-%d) python build_site.py /tmp/ghg-data/out/gaps.csv site/index.html
+      - uses: actions/upload-pages-artifact@v5
+        with: { path: site }
+      - id: deploy
+        uses: actions/deploy-pages@v5

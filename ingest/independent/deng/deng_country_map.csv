@@ -1,0 +1,26 @@
+deng_name,iso3,note
+ARGENTINA,ARG,
+AUSTRALIA,AUS,
+BRAZIL,BRA,
+CANADA,CAN,
+"CHINA,_PEOPLE'S_REPUBLIC_OF",CHN,mask definition (incl. HKG/MAC/TWN?) not verified
+COLOMBIA,COL,
+"CONGO,_(CONGO-KINSHASA)",COD,
+EU_(CONVENTION),EUU,"EU as a UNFCCC Party at the time of the 2022 study (membership EU27 vs EU28 not verified); EUU = ISO user-assigned code, not a country"
+INDIA,IND,
+INDONESIA,IDN,
+IRAN,IRN,
+KAZAKHSTAN,KAZ,
+MEXICO,MEX,
+MONGOLIA,MNG,
+NIGERIA,NGA,
+PAKISTAN,PAK,
+RUSSIA,RUS,
+SOUTH_AFRICA,ZAF,
+SUDAN,SDN,"pre/post-2011 boundary (SDN vs SDN+SSD) not verified"
+THAILAND,THA,
+UNITED_ARAB_EMIRATES,ARE,
+UNITED_STATES,USA,
+VENEZUELA,VEN,
+GULF,X_GULF,"CH4 only: Persian Gulf region group (members not listed in the Zenodo files; see Deng et al. 2022 ESSD 14:1639)"
+KAZ&TKM,X_KAZTKM,"CH4 only: Kazakhstan + Turkmenistan combined"
