@@ -1,5 +1,7 @@
 # GHG Inventory Audit
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24943379.svg)](https://doi.org/10.5281/zenodo.24943379)
+
 **How do national greenhouse-gas inventories compare with independent estimates, and why do they differ?**
 
 This is an independent, reproducible comparison of the national inventories parties submit to the UNFCCC

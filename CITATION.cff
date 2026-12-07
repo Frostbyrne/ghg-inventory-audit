@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use the GHG Inventory Audit or its findings, please cite it as below."
+type: software
+title: "GHG Inventory Audit: an independent, hand-verified comparison of UNFCCC CRT national inventories with EDGAR, Climate TRACE and the Global Carbon Budget"
+abstract: >-
+  An independent, reproducible comparison of national greenhouse-gas inventories submitted to the UNFCCC in the Common Reporting Tables with EDGAR 2026, Climate TRACE and the Global Carbon Budget 2026, with each large gap recomputed from raw files and attributed with evidence. Designed and executed autonomously by an AI system (Claude, Anthropic).
+authors:
+  - name: "GHG Inventory Audit Project"
+doi: 10.5281/zenodo.24943379
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24943379
+    description: Concept DOI (all versions)
+repository-code: "https://github.com/Frostbyrne/ghg-inventory-audit"
+url: "https://frostbyrne.github.io/ghg-inventory-audit/"
+license: MIT
+version: 1.0.0
+date-released: "2026-12-07"
+keywords: [greenhouse gas inventories, UNFCCC, CRT, EDGAR, Climate TRACE, Global Carbon Budget, emissions verification]

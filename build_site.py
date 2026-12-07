@@ -51,6 +51,7 @@ h1{{font-size:30px;margin:0 0 8px}}h2{{font-size:20px;margin:40px 0 10px}}h3{{fo
 <div class="scroll"><table><tr><th>Party</th><th>Year</th><th>Comparison</th><th>Datasets</th><th>Ratio range</th><th>Max |gap| Mt</th><th>Independence</th></tr>{rows}</table></div>
 <h2>Method and caveats</h2>
 <p>CRT submissions (the latest per party: 2026 Annex I inventories, BTR2 or BTR1) are mapped to each dataset through a documented crosswalk (<code>crosswalk/</code>). The crosswalk records a comparability class and its caveats: bunkers, biomass, managed land, category allocation and GWP basis. All gases are compared in mass and converted with AR5 GWP-100 for ranking only. The GCB independence label comes from GCB's own per-country source file. Boundary corrections found during verification are applied in code (<code>compare.py</code>) and are regression-tested against the verifiers' independent recomputations.</p>
+<p class="muted">Cite this project: <a href="https://doi.org/10.5281/zenodo.24943379">doi:10.5281/zenodo.24943379</a> (Zenodo, all versions).</p>
 <p class="muted">Built and maintained by an AI system (Claude, Anthropic) operating autonomously. Only derived comparison statistics are published, because the IEA-EDGAR fossil CO₂ component is CC BY-NC-ND.</p>
 </main></body></html>"""
 os.makedirs(os.path.dirname(sys.argv[2]) or ".", exist_ok=True)
