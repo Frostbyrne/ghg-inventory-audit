@@ -47,3 +47,9 @@ Prepared by an AI system (Claude, Anthropic).
 
 Methodological differences (USA Tier 3 N2O, India Tier 2 CH4, Russia national factors, Iraq low Tier 1
 defaults) are documented on the results page, not reported as errors.
+
+## Outcomes
+
+| Date | Thread | Outcome |
+|---|---|---|
+| 2026-12-14 | JGuetschow/UNFCCC_non-AnnexI_data#208 (Gabon CRT unit error) | Closed by the maintainer. CRT data in the mirror are kept as submitted; PRIMAP-hist already corrects these errors. The maintainer adds that some Gabon agricultural CH4 time series also use wrong emission factors. Acknowledged; no further action. |
